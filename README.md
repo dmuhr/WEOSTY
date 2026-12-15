@@ -21,7 +21,7 @@ A Max for Live OSC parser that integrates **Ableton Live** with **Lightkey**, al
 ## Setup
 
 1. Place all files in the same folder (e.g., `Max/Packages/WEOSTY/externals`).  
-2. In Ableton Live, create a MIDI track and drag the `Multi` object (`WEOSTY_Multi V.1.amxd`) onto the track.  
+2. In Ableton Live, create a MIDI track and drag the `Multi` object (`WEOSTY_Multi V.1.1.amxd`) onto the track.  
 3. Add **one** `Server` object (`WEOSTY_Server V.1.amxd`) per session to monitor and collect data from all `Multi` objects.  
 
 ---
