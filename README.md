@@ -36,6 +36,25 @@ Each `Multi` object allows you to configure mappings between MIDI/automation inp
 - **Hear CC:** Select a CC channel. The incoming CC value is sent.  
 - **Automation:** Use the automation slider corresponding to the track.  
 
+> **Safety:** CC and automation only send while a MIDI note (any note) is held on the track. Releasing the note blocks them again.
+
+CC and automation values are used as-is (0–127, decimals kept). A message is only sent when the outgoing value changes. With **On/Off** and **Toggle**, a message is sent only when the value crosses 0 (0 = off, above 0 = on).
+
+### Modifier ranges
+
+The 0–127 input is mapped onto each modifier's range in Lightkey's own units (see the *OSC* and *Modifiers* sections of the Lightkey User Guide):
+
+| Modifier | 0 → 127 |
+|----------|---------|
+| `intensity`, `dimmer`, `timeOffset`, `xfadeToColor`, `irisSize`, `frostAmount`, `fogAmount` | 0 → 1.0 (0–100 %) |
+| `speed` | 0 → 2.0 (0 = pause, 1.0 = normal speed) |
+| `fadeTime`, `focus`, `zoomAngle` | 0 → 2.0 (0–200 %) |
+| `beatMultiplier` | `/12` → `x1` (centre) → `x12` |
+| `hue` | 0 → 360° |
+| `colorTemperature` | −5000 K → +5000 K |
+| `greenSaturation` | −1.0 → +1.0 (−100 % to +100 %) |
+| `panAngle`, `tiltAngle` | −180° → +180° |
+
 ### Columns and Settings
 
 <img width="766" height="198" alt="Screenshot 2025-10-24 at 08 52 50" src="https://github.com/user-attachments/assets/2853212e-f23d-43f2-9c76-6126ffad4b4f" />
