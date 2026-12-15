@@ -13,7 +13,7 @@ A Max for Live OSC parser that integrates **Ableton Live** with **Lightkey**, al
 - `WEOSTY_Multi` – Main Max for Live object for mapping MIDI/automation to Lightkey cues.  
 - `WEOSTY_Server` – Server object for monitoring and aggregating OSC messages from multiple `Multi` objects.  
 
-> **Note:** All files (including instances and JS parser) should be stored in the same folder, preferably in Max's `externals` folder.
+> **Note:** All files (including instances and JS parser) should be stored in the same folder, preferably in Max's `externals` folder. Version V.1.1 consists of `WEOSTY_Multi V.1.1.amxd`, `WEOSTY_Multi_Instances V.1.1.maxpat`, `WEOSTY_parser_V.1.1.js` and `WEOSTY_Server V.1.1.amxd`. Every file carries its version in its name, so V.1.1 can sit next to an older version without the two loading each other's files.
 
 
 ---
@@ -22,7 +22,7 @@ A Max for Live OSC parser that integrates **Ableton Live** with **Lightkey**, al
 
 1. Place all files in the same folder (e.g., `Max/Packages/WEOSTY/externals`).  
 2. In Ableton Live, create a MIDI track and drag the `Multi` object (`WEOSTY_Multi V.1.1.amxd`) onto the track.  
-3. Add **one** `Server` object (`WEOSTY_Server V.1.amxd`) per session to monitor and collect data from all `Multi` objects.  
+3. Add **one** `Server` object (`WEOSTY_Server V.1.1.amxd`) per session to monitor and collect data from all `Multi` objects.  
 
 ---
 

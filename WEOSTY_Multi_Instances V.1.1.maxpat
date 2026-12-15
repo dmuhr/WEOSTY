@@ -401,11 +401,11 @@
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 336.0, 339.0, 245.0, 22.0 ],
 					"saved_object_attributes" : 					{
-						"filename" : "parser.js",
+						"filename" : "WEOSTY_parser_V.1.1.js",
 						"parameter_enable" : 0
 					}
 ,
-					"text" : "js parser.js"
+					"text" : "js WEOSTY_parser_V.1.1.js"
 				}
 
 			}
@@ -1312,7 +1312,7 @@
 		}
 ,
 		"dependency_cache" : [ 			{
-				"name" : "parser.js",
+				"name" : "WEOSTY_parser_V.1.1.js",
 				"bootpath" : "~/Music/Ableton/User Library/Presets/MIDI Effects/Max MIDI Effect/WEOST",
 				"patcherrelativepath" : ".",
 				"type" : "TEXT",
